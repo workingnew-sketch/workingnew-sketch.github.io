@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://workingnew-sketch.github.io/sitemap.xml
+Sitemap: https://panchbhasha.pages.dev/sitemap.xml

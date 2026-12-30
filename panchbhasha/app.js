@@ -929,9 +929,9 @@
   /* ---------------- 3D hero: the logo flower in glazed pottery ----------------
      Five petals = five languages, the centre bead = Hinglish. The chosen output language turns to
      the top and is glazed turmeric; clicking a petal chooses that language (the chips below do the
-     same for keyboard and screen readers). The page scrolls through a 3D stepwell around it. Loaded last, from one pinned Three.js file in vendor/. Without WebGL
+     same for keyboard and screen readers). The page scrolls through a 3D stepwell around it. Loaded last, from one pinned Three.js file in vendor/, cut down to the parts used here. Without WebGL
      or on data saver a flat drawing is shown. Still when "reduce motion" is on, paused off screen. */
-  const THREE_URL = "./vendor/three-0.170.0.module.min.js";
+  const THREE_URL = "./vendor/three-0.170.0.custom.min.js";
   const GLYPH_FONT = "'Tiro Devanagari Sanskrit', 'Noto Serif Devanagari', serif";
   function startHero3D() {
     const host = $("hero3d");
