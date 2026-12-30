@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<!-- Security policy: only this site's own files, the event script at the end of the page (by hash) and Google Analytics run. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-4kSiLl2047Hi3A2TaKle2QuUNnQoaPwdKyNV216WZ9s=' https://www.googletagmanager.com/gtag/js; style-src 'self'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com; connect-src https://translate.googleapis.com https://clients5.google.com https://inputtools.google.com https://api.mymemory.translated.net https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindi, Marwadi aur Sanskrit translator | Panchbhasha</title>
+<meta name="description" content="Hindi, Marwadi aur Sanskrit translator: Panchbhasha par English, Marathi ya Hinglish bhi free mein translate kijiye, phir matlab check kijiye.">
+<link rel="canonical" href="https://workingnew-sketch.github.io/panchbhasha/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panchbhasha">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Panchbhasha: Hindi, Marwadi aur Sanskrit translator">
+<meta property="og:description" content="Hindi, Marwadi aur Sanskrit translator: Panchbhasha par English, Marathi ya Hinglish bhi free mein translate kijiye, phir matlab check kijiye.">
+<meta property="og:url" content="https://workingnew-sketch.github.io/panchbhasha/">
+<meta property="og:image" content="https://workingnew-sketch.github.io/panchbhasha/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neeli baori ke saamne 3D phool, jiski har pankhudi ek bhasha hai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F2B6C">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./logo.png">
+<link rel="preload" href="./fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site.css?v=9">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://workingnew-sketch.github.io/panchbhasha/#organization",
+   "name": "Panchbhasha",
+   "url": "https://workingnew-sketch.github.io/panchbhasha/",
+   "description": "Panchbhasha is a free online translator for English, Hindi, Hinglish, Sanskrit, Marathi and Marwadi. Jawab ko wapas translate karke aap matlab bhi check kar sakte hain.",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://workingnew-sketch.github.io/panchbhasha/logo.png",
+    "width": 512,
+    "height": 512
+   },
+   "foundingDate": "2026-12",
+   "founder": {
+    "@type": "Person",
+    "@id": "https://workingnew-sketch.github.io/panchbhasha/about/#nakul-vyas",
+    "name": "Nakul Vyas",
+    "url": "https://www.nakulvyas.in/",
+    "jobTitle": "Web developer aur video editor"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Jalna",
+    "addressRegion": "Maharashtra",
+    "addressCountry": "IN"
+   },
+   "telephone": "+917820826776",
+   "email": "gotnakulvyas44@gmail.com",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "telephone": "+917820826776",
+    "email": "gotnakulvyas44@gmail.com",
+    "url": "https://workingnew-sketch.github.io/panchbhasha/contact/",
+    "areaServed": "IN",
+    "availableLanguage": [
+     "Hindi",
+     "English"
+    ]
+   },
+   "sameAs": [
+    "https://github.com/workingnew-sketch"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://workingnew-sketch.github.io/panchbhasha/#website",
+   "name": "Panchbhasha",
+   "url": "https://workingnew-sketch.github.io/panchbhasha/",
+   "inLanguage": "hi-Latn",
+   "publisher": {
+    "@id": "https://workingnew-sketch.github.io/panchbhasha/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://workingnew-sketch.github.io/panchbhasha/#faq",
+   "isPartOf": {
+    "@id": "https://workingnew-sketch.github.io/panchbhasha/#website"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Panchbhasha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Panchbhasha is a free translation website. Yeh English, Hindi, Hinglish, Sanskrit, Marathi aur Marwadi ke beech text translate karti hai. Panchbhasha un logon ke liye hai jo ghar aur kaam mein alag bhasha likhte hain. Iska naam paanch bhashaon se bana, aur Hinglish chhatha vikalp hai."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How to translate text on Panchbhasha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "“Is bhasha se” mein apni bhasha chuniye, ya “Auto pehchan” rehne dijiye. “Is bhasha mein” mein woh bhasha chuniye jismein jawab chahiye. Text likhiye ya paste kijiye, 5,000 akshar tak. Translation apne aap aa jaata hai. “Wapas check” dabaiye aur dekhiye ki matlab wahi raha ya nahi. Jawab ko copy kijiye, ya speaker dabakar suniye."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does Panchbhasha cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Panchbhasha ki keemat ₹0 hai, yaani yeh poori tarah free hai. Account banane, login karne ya koi app install karne ki zaroorat nahi. Website kholiye, text likhiye aur translation usi page par aa jaata hai. Panchbhasha ka koi paid plan nahi, aur koi page payment nahi maangta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is Panchbhasha translation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Panchbhasha ka translation machine se banta hai, isliye har vakya 100% sahi nahi hota. Galti sabse zyada muhavaron, Sanskrit grammar aur Marwadi ki local boliyon mein ho sakti hai. Sanskrit aur Marwadi abhi beta mein hain. Legal, medical ya sarkari kaagaz ki jaanch bhasha jaanne wale insaan se zaroor karwaiye."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Hinglish and Hindi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hinglish aur Hindi mein sabse bada farak lipi ka hai. Hindi Devanagari mein likhi jaati hai, aur Hinglish Roman akshar mein, jaise “mera naam kya hai”. Hinglish shabd pehli baar 1967 mein darj hua tha. Iski spelling tay nahi hoti, isliye “hai” kabhi “h” bhi likha milta hai."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does “Wapas check” do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "“Wapas check” Panchbhasha ke jawab ko phir se aapki bhasha mein translate karta hai. Aap dono text saath mein padh kar dekh sakte hain ki matlab wahi raha ya badal gaya. Saath mein yeh bhi dikhta hai ki kitne pratishat shabd milte hain. Yeh ek andaza hai, sahi hone ki guarantee nahi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much text can Panchbhasha translate at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ek baar mein Panchbhasha 5,000 akshar tak ka text translate karta hai. Isse lamba text ho to use hisson mein baant kar daaliye. Aapke likhna rokte hi translation apne aap shuru ho jaata hai, aur computer par Ctrl + Enter dabane se turant shuru hota hai."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where does Panchbhasha save my text?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Aapka text Panchbhasha ke kisi server par save nahi hota. Aakhri 12 translation sirf aapke device par rehte hain, aur “Sab hataiye” dabane se mit jaate hain. Translation ke liye text Google aur MyMemory ki services ko bheja jaata hai, isliye password ya niji jaankari mat likhiye."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="dabu" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Panchbhasha home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <g>
+          <circle class="petal" pathLength="1" cx="32" cy="18" r="8"/>
+          <circle class="petal" pathLength="1" cx="45.3" cy="27.7" r="8"/>
+          <circle class="petal" pathLength="1" cx="40.2" cy="43.3" r="8"/>
+          <circle class="petal" pathLength="1" cx="23.8" cy="43.3" r="8"/>
+          <circle class="petal" pathLength="1" cx="18.7" cy="27.7" r="8"/>
+        </g>
+        <circle class="bindu" cx="32" cy="32" r="5"/>
+      </svg>
+      <span class="brand-name">Panchbhasha</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <span><a class="textlink" href="#sawaal">Sawaal-jawab</a>
+      <a class="textlink" href="./about/">About</a>
+      <a class="textlink" href="./contact/">Contact</a></span>
+    <a class="ghost-btn" href="#history" aria-label="Pichhle translation dekhiye">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/><path d="M12 7v5l3 2"/></svg>
+      <span class="history-btn-label">Pichhle translation</span>
+    </a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="intro">
+    <div>
+    <h1>Hindi, Marwadi aur Sanskrit translator</h1>
+    <p class="slogan">Paanch bhashayein, ek hi jagah.</p>
+    <p>Panchbhasha is a free online translator for English, Hindi, Hinglish, Sanskrit, Marathi and Marwadi. Jawab ko wapas translate karke aap matlab bhi check kar sakte hain. Ise Jalna, Maharashtra ke Nakul Vyas ne un logon ke liye banaya jo ghar aur kaam mein alag bhasha likhte hain.</p>
+    <a class="primary cta" href="#desk">Abhi translate kijiye</a>
+    </div>
+    <div class="hero3d" id="hero3d" aria-hidden="true">
+      <svg viewBox="8 8 48 48"><circle cx="32" cy="18" r="8" fill="#1F2B6C"/><circle cx="45.3" cy="27.7" r="8" fill="#1F2B6C"/><circle cx="40.2" cy="43.3" r="8" fill="#1F2B6C"/><circle cx="23.8" cy="43.3" r="8" fill="#1F2B6C"/><circle cx="18.7" cy="27.7" r="8" fill="#1F2B6C"/><circle cx="32" cy="32" r="5" fill="#E3A21A"/></svg>
+    </div>
+  </section>
+
+  <div class="stage">
+    <section class="desk" id="desk" aria-label="Translator" data-ui>
+      <div class="progress" aria-hidden="true"></div>
+
+      <div class="langbar">
+        <div>
+          <label class="langlabel" id="fromLabel" for="fromSelect">Is bhasha se</label>
+          <div class="langgroup" role="radiogroup" aria-label="Is bhasha se" id="fromGroup"></div>
+          <select class="langselect" id="fromSelect" aria-labelledby="fromLabel"></select>
+        </div>
+        <button class="swap" id="swapBtn" type="button" aria-label="Dono bhashayein aapas mein badliye">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg>
+        </button>
+        <div>
+          <label class="langlabel" id="toLabel" for="toSelect">Is bhasha mein</label>
+          <div class="langgroup" role="radiogroup" aria-label="Is bhasha mein" id="toGroup"></div>
+          <select class="langselect" id="toSelect" aria-labelledby="toLabel"></select>
+        </div>
+      </div>
+
+      <div class="panes">
+        <div class="pane src">
+          <label for="src" class="sr-only">Translate karne ke liye text</label>
+          <textarea id="src" placeholder="Yahan likhiye…" spellcheck="false" autocomplete="off"></textarea>
+          <button class="clear-x" id="clearBtn" type="button" aria-label="Text mitaiye">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+          <div class="tools">
+            <span class="count" id="count">0 / 5,000</span>
+            <div class="btnrow">
+              <button class="icon-btn" id="pasteBtn" type="button" aria-label="Paste kijiye" data-tip="Paste">
+                <svg class="main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/></svg>
+              </button>
+              <button class="icon-btn" id="speakSrcBtn" type="button" aria-label="Apna text suniye" data-tip="Suniye">
+                <svg class="main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                <svg class="alt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+              </button>
+              <button class="primary" id="goBtn" type="button">
+                Translate karein <span class="kbd" aria-hidden="true">Ctrl ↵</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane out">
+          <div class="output placeholder" id="out" role="status" aria-live="polite" aria-atomic="true">Translation yahan dikhega</div>
+          <div class="tools">
+            <span class="count" id="outMeta"></span>
+            <div class="btnrow">
+              <button class="icon-btn" id="checkBtn" type="button" aria-label="Wapas translate karke check kijiye" data-tip="Wapas check" disabled>
+                <svg class="main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20v-4h-4"/></svg>
+              </button>
+              <button class="icon-btn" id="speakBtn" type="button" aria-label="Translation suniye" data-tip="Suniye" disabled>
+                <svg class="main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                <svg class="alt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+              </button>
+              <button class="icon-btn" id="copyBtn" type="button" aria-label="Translation copy kijiye" data-tip="Copy" disabled>
+                <svg class="main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+                <svg class="alt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="check" id="check" aria-hidden="true">
+        <div>
+          <div class="check-inner">
+            <div class="check-head" id="checkHead">Wapas translation</div>
+            <div class="check-text" id="checkText"></div>
+            <div class="check-hint" id="checkHint"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="slab">
+    <p class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.5"/></svg>
+      <span>Yeh machine translation hai. Koi bhi machine har vakya 100% sahi nahi deti, khaas kar muhavare, Sanskrit grammar, Marwadi ki local boliyan aur Hinglish ki spelling (ek hi shabd kai tarah likha jaata hai, jaise “hai” aur “h”). Legal, medical ya sarkari kaagaz ke liye “Wapas check” se matlab milaiye aur kisi jaankar se padhwa lijiye. Marwadi aur Sanskrit abhi <strong>beta</strong> mein hain: inmein galtiyan zyada ho sakti hain.</span>
+    </p>
+    <p class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <span>Privacy: aapka likha text translation ke liye Google aur MyMemory ki services par bheja jaata hai. Password, bank details ya koi niji jaankari yahan mat likhiye. Pichhle translation sirf isi device par save rehte hain.</span>
+    </p>
+    </div>
+
+    <section class="history slab" id="history" aria-labelledby="histTitle">
+      <div class="history-head">
+        <h2 id="histTitle">Pichhle translation</h2>
+        <button class="ghost-btn" id="clearHistBtn" type="button" hidden>Sab hataiye</button>
+      </div>
+      <ol id="histList"></ol>
+      <p class="empty" id="histEmpty">Abhi koi translation nahi hai. Aapke aakhri 12 translation isi device par save rahenge.</p>
+    </section>
+
+    <section class="slab info" id="kya-hai">
+      <div class="duo">
+      <div>
+      <h2>Panchbhasha at a glance</h2>
+      <p>Panchbhasha 6 vikalpon ke beech 30 jode translate karta hai, jaise Hindi se Marwadi ya Sanskrit se English. Text likhte hi jawab usi page par aata hai, bina account ke. Founder <a rel="author" href="./about/#nakul-vyas">Nakul Vyas</a>, web developer aur video editor, ne ise Jalna, Maharashtra, India mein December 2026 mein shuru kiya.</p>
+      <p><a href="./about/">Panchbhasha ke baare mein aur padhiye</a></p>
+      </div>
+      <div>
+      <ul>
+        <li>6 vikalp: English, Hindi, Hinglish, Sanskrit, Marathi, Marwadi</li>
+        <li>Keemat: ₹0, bina account</li>
+        <li>Seema: ek baar mein 5,000 akshar</li>
+        <li>Beta: Sanskrit aur Marwadi</li>
+        <li>Shuruaat: December 2026, Jalna</li>
+      </ul>
+      </div>
+      </div>
+    </section>
+
+    <section class="slab info" id="bhashayein">
+      <h2>Hindi, Marwadi aur Sanskrit translator ki bhashayein</h2>
+      <p>Panchbhasha mein Hindi, Marwadi aur Sanskrit ke saath Marathi, English aur Hinglish milte hain, yaani kul 6 vikalp. Inmein se Hindi, Marathi aur Sanskrit <a href="https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India">Bharat ke samvidhan ki 22 anusuchit bhashaon</a> mein hain. Marwadi us soochi mein nahi hai. Uske liye Panchbhasha ek alag dataset bhi rakhta hai.</p>
+      <div class="trio">
+        <div>
+          <h3>Marwadi translator</h3>
+          <p>Hindi ya English se Marwadi mein, aur ulta bhi. Panchbhasha ne apne Marwadi dataset ko khud gina hai: 41 shabd aur 64 vakya. Baaki machine translation hai. <a href="https://en.wikipedia.org/wiki/Marwari_language">Marwadi ki kareeb do darjan boliyan</a> hain, isliye jawab kisi bolne wale se mila lijiye.</p>
+          <a href="#desk" data-to="mwr">Marwadi mein translate kijiye</a>
+        </div>
+        <div>
+          <h3>Sanskrit translator</h3>
+          <p>Hindi, English ya Marathi ke vakya Sanskrit mein, Devanagari lipi mein. Padhai aur chhote vakyon ke liye kaam ka hai. Vakya chhote aur seedhe rakhiye, aur grammar kisi jaankar se jaanch lijiye.</p>
+          <a href="#desk" data-to="sa">Sanskrit mein translate kijiye</a>
+        </div>
+        <div>
+          <h3>Hinglish translator</h3>
+          <p>Apne phone ke aam keyboard se Hindi likhiye, Devanagari type karne ki zaroorat nahi. Panchbhasha khud pehchan leta hai ki text Hinglish hai. Jawab bhi Roman akshar mein mil sakta hai, taaki use WhatsApp par seedhe bhej sakein.</p>
+          <a href="#desk" data-to="hinglish">Hinglish mein translate kijiye</a>
+        </div>
+      </div>
+      <table>
+        <caption>Bhasha, lipi aur sthiti</caption>
+        <thead><tr><th scope="col">Bhasha</th><th scope="col">Jawab ki lipi</th><th scope="col">Sthiti</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Hindi</th><td>Devanagari</td><td>Chalu</td></tr>
+          <tr><th scope="row">English</th><td>Roman</td><td>Chalu</td></tr>
+          <tr><th scope="row">Hinglish</th><td>Roman</td><td>Chalu, spelling alag ho sakti hai</td></tr>
+          <tr><th scope="row">Marathi</th><td>Devanagari</td><td>Chalu</td></tr>
+          <tr><th scope="row">Sanskrit</th><td>Devanagari</td><td>Beta</td></tr>
+          <tr><th scope="row">Marwadi</th><td>Devanagari</td><td>Beta</td></tr>
+        </tbody>
+      </table>
+      <h3>Our data: Marwadi aur Hindi ke shabd kitne alag hain</h3>
+      <p>Humne December 2026 mein apne Marwadi dataset ke 41 shabd unke Hindi matlab se milaye. 32 shabd (78%) alag nikle, jaise “kathai” yaani kahan, aur “ghano” yaani bahut. Baaki 9 shabd dono mein same hain, jaise ghar, doodh aur raat.</p>
+      <p>Sirf nuqte ka farak humne alag nahi gina. Dataset chhota hai aur native speaker ne ise abhi jaancha nahi, isliye yeh number poori Marwadi bhasha ka nahi, sirf in 41 shabdon ka hai.</p>
+    </section>
+
+    <section class="slab info" id="sawaal">
+      <h2>Aksar pooche jaane wale sawaal</h2>
+      <div class="qa">
+        <div>
+          <h3>What is Panchbhasha?</h3>
+          <p>Panchbhasha is a free translation website. Yeh English, Hindi, Hinglish, Sanskrit, Marathi aur Marwadi ke beech text translate karti hai. Panchbhasha un logon ke liye hai jo ghar aur kaam mein alag bhasha likhte hain. Iska naam paanch bhashaon se bana, aur Hinglish chhatha vikalp hai.</p>
+        </div>
+        <div>
+          <h3>How to translate text on Panchbhasha?</h3>
+          <ol>
+            <li>“Is bhasha se” mein apni bhasha chuniye, ya “Auto pehchan” rehne dijiye.</li>
+            <li>“Is bhasha mein” mein woh bhasha chuniye jismein jawab chahiye.</li>
+            <li>Text likhiye ya paste kijiye, 5,000 akshar tak. Translation apne aap aa jaata hai.</li>
+            <li>“Wapas check” dabaiye aur dekhiye ki matlab wahi raha ya nahi.</li>
+            <li>Jawab ko copy kijiye, ya speaker dabakar suniye.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>How much does Panchbhasha cost?</h3>
+          <p>Panchbhasha ki keemat ₹0 hai, yaani yeh poori tarah free hai. Account banane, login karne ya koi app install karne ki zaroorat nahi. Website kholiye, text likhiye aur translation usi page par aa jaata hai. Panchbhasha ka koi paid plan nahi, aur koi page payment nahi maangta.</p>
+        </div>
+        <div>
+          <h3>How accurate is Panchbhasha translation?</h3>
+          <p>Panchbhasha ka translation machine se banta hai, isliye har vakya 100% sahi nahi hota. Galti sabse zyada muhavaron, Sanskrit grammar aur Marwadi ki local boliyon mein ho sakti hai. Sanskrit aur Marwadi abhi beta mein hain. Legal, medical ya sarkari kaagaz ki jaanch bhasha jaanne wale insaan se zaroor karwaiye.</p>
+        </div>
+        <div>
+          <h3>What is the difference between Hinglish and Hindi?</h3>
+          <p>Hinglish aur Hindi mein sabse bada farak lipi ka hai. Hindi Devanagari mein likhi jaati hai, aur Hinglish Roman akshar mein, jaise “mera naam kya hai”. Hinglish shabd <a href="https://en.wikipedia.org/wiki/Hinglish">pehli baar 1967 mein darj hua</a> tha. Iski spelling tay nahi hoti, isliye “hai” kabhi “h” bhi likha milta hai.</p>
+        </div>
+        <div>
+          <h3>What does “Wapas check” do?</h3>
+          <p>“Wapas check” Panchbhasha ke jawab ko phir se aapki bhasha mein translate karta hai. Aap dono text saath mein padh kar dekh sakte hain ki matlab wahi raha ya badal gaya. Saath mein yeh bhi dikhta hai ki kitne pratishat shabd milte hain. Yeh ek andaza hai, sahi hone ki guarantee nahi.</p>
+        </div>
+        <div>
+          <h3>How much text can Panchbhasha translate at once?</h3>
+          <p>Ek baar mein Panchbhasha 5,000 akshar tak ka text translate karta hai. Isse lamba text ho to use hisson mein baant kar daaliye. Aapke likhna rokte hi translation apne aap shuru ho jaata hai, aur computer par Ctrl + Enter dabane se turant shuru hota hai.</p>
+        </div>
+        <div>
+          <h3>Where does Panchbhasha save my text?</h3>
+          <p>Aapka text Panchbhasha ke kisi server par save nahi hota. Aakhri 12 translation sirf aapke device par rehte hain, aur “Sab hataiye” dabane se mit jaate hain. Translation ke liye text Google aur MyMemory ki services ko bheja jaata hai, isliye password ya niji jaankari mat likhiye.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slab info" id="sampark">
+      <h2>Galat translation ki khabar dijiye</h2>
+      <p>Galat jawab, Marwadi ka sahi shabd ya koi sujhaav Hindi, Hinglish ya English mein likh bhejiye. Message seedha Nakul Vyas ko milega: phone <a href="tel:+917820826776">+91 78208 26776</a> ya email <a href="mailto:gotnakulvyas44@gmail.com">gotnakulvyas44@gmail.com</a>.</p>
+      <a class="primary" href="./contact/">Contact page kholiye</a>
+    </section>
+  </div>
+  </main>
+
+  <div class="vista" aria-hidden="true"></div>
+  <footer class="slab">
+    <p>Panchbhasha is a free online translator for English, Hindi, Hinglish, Sanskrit, Marathi and Marwadi. Jawab ko wapas translate karke aap matlab bhi check kar sakte hain. Marwadi ke 105 shabd aur vakya “Mixed Marwari Starter Dataset v1” se liye gaye hain, jinki native speaker se jaanch abhi baaki hai.</p>
+    <nav aria-label="Footer">
+      <a class="textlink" href="./">Translator</a>
+      <a class="textlink" href="#sawaal">Sawaal-jawab</a>
+      <a class="textlink" href="./about/">About</a>
+      <a class="textlink" href="./contact/">Contact</a>
+      <a class="textlink" href="./privacy/">Privacy</a>
+      <a class="textlink" href="./terms/">Terms</a>
+      <a class="textlink" href="https://github.com/workingnew-sketch">GitHub</a>
+    </nav>
+  </footer>
+</div>
+
+<noscript><p class="toast show">Translator chalane ke liye browser mein JavaScript chalu kijiye.</p></noscript>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="./app.js?v=9" defer></script>
+<script src="./analytics.js?v=9" defer></script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-86CYB931HL" defer></script>
+<script>
+function track(name, details) {
+  if (window.gtag) gtag("event", name, details || {});
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (!a) return;
+  if (a.href.startsWith("tel:")) track("click_call");
+  else if (a.href.startsWith("mailto:")) track("click_email");
+  else if (a.href.startsWith("https://api.whatsapp.com/")) track("click_whatsapp");
+});
+document.addEventListener("submit", () => track("generate_lead", { method: "whatsapp_form" }));
+</script>
+</body>
+</html>
